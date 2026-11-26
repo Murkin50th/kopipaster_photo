@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Кто ты?",
+    "slug": "MyReactNatApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/oFgpDGc0QClot9CWqwtIRdHYWUM0dSZbHxwy54v270xG5CWuLtVBy726q6a4CAx9EzHz8daRhf-aUpEOv2Q13v5f.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.murkas.MyReactNatApp",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/oFgpDGc0QClot9CWqwtIRdHYWUM0dSZbHxwy54v270xG5CWuLtVBy726q6a4CAx9EzHz8daRhf-aUpEOv2Q13v5f.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.murkas.MyReactNatApp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7128ac04-dfc8-4afc-881f-df77a4e6ae80"
+      }
+    }
+  }
+}
